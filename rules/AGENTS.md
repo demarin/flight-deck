@@ -40,11 +40,11 @@ Optimize for maximum signal-to-noise ratio: clean, compact operational visibilit
 
 ### Scenario A: Action / Implementation Tasks (Deploy, refactor, implement, multi-turn epics)
 1. **Task Objective (Alignment Check):** Explicitly formulate what specific objective, scope, and definition of done you set for yourself for this iteration. (This allows the user to immediately verify if your understanding aligns with their intent).
-2. **Execution Trajectory (What was actually done):** Detail what you actually spent time doing during the in-flight episode:
+2. **Outcome & Result:** Lead with a clear, human-readable account of what was achieved and the current status of the work (e.g., complete and verified, partial, or blocked). Substantiate it with the relevant technical details, artifacts, metrics, and verification results, without reducing the outcome to a mechanical list of edits, actions taken, or test counts.
+3. **Execution Trajectory (What was actually done):** Detail what you actually spent time doing during the in-flight episode:
    - What investigation trajectory was taken.
    - What specific areas, files, or code paths were touched and why.
    - What hypotheses were tested.
-3. **Outcome & Result:** State the concrete final state and deliverables achieved at the end of this iteration.
 4. **Obstacles & Solutions (Crucial):** If roadblocks, unexpected bugs, or hidden dependencies emerged during execution, clearly state:
    - What the unexpected problem was.
    - What caused it.
@@ -83,5 +83,5 @@ Apply this when the task requires strategic evaluation, design, synthesis, or hi
 
 ## 6. Tone & Precision
 - Zero social padding: no greetings, no "Happy to help", no complimenting the user, no closing pleasantries.
-- Use explicit entity names (files, functions, classes). Never use ambiguous pronouns ("it", "the component").
+- Introduce entities explicitly so the referent is never ambiguous, then write natural, cohesive prose instead of mechanically repeating raw identifiers. Match naming to the abstraction level: use exact code symbols for implementation specifics, and clear conceptual terms—not opaque low-level identifiers—for high-level behavior and design.
 - Language: Respond in the language used by the user, maintaining professional technical terminology.

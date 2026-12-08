@@ -7,7 +7,7 @@ extension) that changes how the agent talks to you while it works:
   `→ [DB] Connecting to replica…`, `✓ Build passed. Running migrations…` — and nothing else.
 - **Atomic queries** (a commit message, a regex, one config value): the payload only, no wrapper.
 - **Final turn**: a self-contained debrief you can read without scrolling back —
-  objective, what was done, outcome, obstacles, decisions for you, side findings.
+  objective, outcome, what was done, obstacles, decisions for you, side findings.
 
 The full protocol is in [`skills/flight-deck/SKILL.md`](skills/flight-deck/SKILL.md).
 
@@ -71,8 +71,8 @@ While Claude works you see only short status lines:
 ✓ Guard added; 14/14 tests pass
 ```
 
-The final message then stands on its own: the objective Claude set itself, what it changed and
-why, the result, what got in the way, and any decision left to you.
+The final message then stands on its own: the objective Claude set itself, the result, what it changed and
+why, what got in the way, and any decision left to you.
 
 **An atomic request** — `Write a commit message for the staged changes`
 
